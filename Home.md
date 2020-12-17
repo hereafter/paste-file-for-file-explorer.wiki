@@ -1,1 +1,3 @@
-Welcome to the paste-file-for-windows-explorer wiki!
+Directly save image and text on clipboard to Windows File Explorer as a file.
+
+
