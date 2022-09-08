@@ -1,6 +1,12 @@
 Directly save image and text on clipboard to Windows File Explorer as a file.
 
 
+# Now shortcut works in File Dialogs
+
+![demo](https://user-images.githubusercontent.com/1483954/189165901-58fb5beb-0d49-4a79-a00a-3ef2503b4d0d.gif)
+
+Copy an image, paste into a file open dialog
+
 # Paste an image to File
 
 ![DemoPasteImageToFile](https://user-images.githubusercontent.com/1483954/189156570-cd78c759-0760-43c5-bfe3-7a6cb75c6f35.gif)
